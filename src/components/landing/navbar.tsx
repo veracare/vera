@@ -12,7 +12,7 @@ export function Navbar() {
             <Activity className="h-6 w-6 text-white" />
           </div>
           <span className="text-2xl font-bold tracking-tight text-navy">
-            Vera
+            VERA
           </span>
         </Link>
 

@@ -13,7 +13,7 @@ export function Footer() {
                 <Activity className="h-6 w-6 text-white" />
               </div>
               <span className="text-2xl font-bold tracking-tight text-navy">
-                Vera
+                VERA
               </span>
             </Link>
             <p className="text-navy/60 max-w-sm font-medium leading-relaxed">
@@ -44,7 +44,7 @@ export function Footer() {
         
         <div className="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-slate-100 gap-4">
           <p className="text-sm font-medium text-navy/30">
-            © {new Date().getFullYear()} Vera. Todos los derechos reservados.
+            © {new Date().getFullYear()} VERA. Todos los derechos reservados.
           </p>
           <div className="flex gap-8 text-sm font-medium text-navy/30">
             <Link href="#" className="hover:text-navy transition-colors">Privacidad</Link>

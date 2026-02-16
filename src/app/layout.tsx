@@ -2,7 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Vera | Automatización de Ingresos para Clínicas Dentales',
+  title: 'VERA | Automatización de Ingresos para Clínicas Dentales',
   description: 'Elimina tiempos muertos y reactiva pacientes con IA quirúrgica. CRM y motor de ingresos para odontólogos de alto rendimiento.',
 };
 
