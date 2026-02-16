@@ -12,7 +12,7 @@ export function Navbar() {
             <Activity className="h-6 w-6 text-white" />
           </div>
           <span className="text-2xl font-bold tracking-tight text-navy">
-            DentalFlow <span className="text-cyan-500">AI</span>
+            Vera
           </span>
         </Link>
 

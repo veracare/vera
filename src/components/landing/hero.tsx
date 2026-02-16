@@ -22,7 +22,7 @@ export function Hero() {
             </h1>
             
             <p className="text-xl text-navy/60 leading-relaxed mb-10 font-medium">
-              DentalFlow AI utiliza Inteligencia Artificial Quirúrgica para reactivar pacientes inactivos, llenar cancelaciones al instante y aumentar la facturación de su clínica automáticamente.
+              Vera utiliza Inteligencia Artificial Quirúrgica para reactivar pacientes inactivos, llenar cancelaciones al instante y aumentar la facturación de su clínica automáticamente.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">
